@@ -9,7 +9,7 @@ Let's make a quick cheat game, can cheat on resources thanks to `vdata` database
 - [X] catapult:
       - [X] destroy wall
       - [X] destroy a building
-      - [X] destroy a village (cf [#13](https://github.com/Benjamin-Loison/TravianZ/issues/13))
-- [X] chief (cf [#15](https://github.com/Benjamin-Loison/TravianZ/issues/15))
+      - [ ] destroy a village (cf [#13](https://github.com/Benjamin-Loison/TravianZ/issues/13))
+- [ ] chief (cf [#15](https://github.com/Benjamin-Loison/TravianZ/issues/15))
 - [X] cranny
-- [ ] artefacts/win the game?
+- [ ] artefacts/win the game (cf [#17](https://github.com/Benjamin-Loison/TravianZ/issues/17))
