@@ -10,6 +10,6 @@ Let's make a quick cheat game, can cheat on resources thanks to `vdata` database
       - [X] destroy wall
       - [X] destroy a building
       - [X] destroy a village (cf [#13](https://github.com/Benjamin-Loison/TravianZ/issues/13))
-- [ ] chief
+- [X] chief (cf [#15](https://github.com/Benjamin-Loison/TravianZ/issues/15))
 - [X] cranny
 - [ ] artefacts/win the game?
