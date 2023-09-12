@@ -1,7 +1,7 @@
 Let's make a quick cheat game, can cheat on resources thanks to `vdata` database table.
 
 - [X] traps
-- [ ] german
+- [X] german
 - [X] palace
 - [X] roman buildings
 - [X] make a new village
