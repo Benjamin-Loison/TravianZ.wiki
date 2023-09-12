@@ -1,0 +1,9 @@
+- [ ] traps
+- [ ] german
+- [ ] roman buildings
+- [ ] make a new village
+- [ ] add Village
+- [ ] attack oasis (can edit hero - troops)
+- [ ] catapult: destroy a building and village
+- [ ] chief
+- [ ] cranny
