@@ -4,12 +4,12 @@ Let's make a quick cheat game, can cheat on resources thanks to `vdata` database
 - [ ] german
 - [X] palace
 - [X] roman buildings
-- [ ] make a new village
-- [x] attack and get an oasis (can edit hero - troops)
-- [ ] catapult:
+- [X] make a new village
+- [X] attack and get an oasis
+- [X] catapult:
       - [X] destroy wall
       - [X] destroy a building
-      - [ ] destroy a village
+      - [X] destroy a village (cf #13)
 - [ ] chief
 - [X] cranny
 - [ ] artefacts/win the game?
